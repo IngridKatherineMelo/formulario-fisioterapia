@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Cita Fisioterapéutica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main>
+        <header>
+            <h1>Registro de Cita Médica - Fisioterapia</h1>
+        </header>
+
+        <form action="#" method="post">
+            
+            <fieldset>
+                <legend>Información del Paciente</legend>
+                <label for="nombre">Nombre Completo:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="id_paciente">ID/Cédula:</label>
+                <input type="number" id="id_paciente" name="id_paciente" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Historial y Estado Actual</legend>
+                <label for="citas_previas">Citas previas (cantidad):</label>
+                <input type="number" id="citas_previas" name="citas_previas" min="0">
+
+                <label for="estado_salud">Estado de salud general:</label>
+                <textarea id="estado_salud" name="estado_salud" placeholder="Describa el estado actual..."></textarea>
+            </fieldset>
+
+            <fieldset>
+                <legend>Detalles de la Sesión</legend>
+                <label for="actividad">Actividad realizada:</label>
+                <textarea id="actividad" name="actividad" rows="4"></textarea>
+
+                <label for="formula">Fórmula médica / Recomendaciones:</label>
+                <textarea id="formula" name="formula" rows="3"></textarea>
+            </fieldset>
+
+            <button type="submit">Guardar Registro</button>
+        </form>
+    </main>
+
+</body>
+</html>
